@@ -1,17 +1,60 @@
-# panelkita_app
+# PanelKita App
 
-A new Flutter project.
+PanelKita is a Flutter mobile application prototype for an Indonesian market research panel. The app lets panelists submit shopping receipts, earn points, and manage their profile.
 
-## Getting Started
+## Project Structure
 
-This project is a starting point for a Flutter application.
+- `lib/main.dart` — App entry point
+- `lib/screens/` — All app screens and navigation flows
+  - `login_screen.dart` — Login and forgot password navigation
+  - `home_screen.dart` — Main dashboard with bottom navigation
+  - `input_step1_screen.dart` — Step 1: store and purchase date input
+  - `input_step2_screen.dart` — Step 2: receipt photo and total amount input
+  - `input_step3_screen.dart` — Step 3: product details and final submission
+  - `forgot_password_screen.dart` — Password recovery screen
+  - `history_screen.dart` — Shopping history screen
+  - `profile_screen.dart` — User profile screen
+- `lib/theme/app_colors.dart` — App color definitions
+- `lib/widgets/custom_text_field.dart` — Reusable text field widget
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Login screen with forgot password navigation
+- Bottom navigation with Beranda, Riwayat, and Profil tabs
+- Three-step purchase submission flow
+- Input validation for required fields and numeric values
+- Editable product detail entry
+- Success confirmation dialog after submission
+- Mock history and profile views
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Requirements
+
+- Flutter SDK
+- Dart SDK
+- Android Studio / VS Code (recommended)
+- Android emulator or device for running the app
+
+## Run the app
+
+From the project root:
+
+```bash
+flutter pub get
+flutter run
+```
+
+To run on a specific device or emulator:
+
+```bash
+flutter devices
+flutter run -d <device_id>
+```
+
+## Notes
+
+- This project is an app prototype and currently uses mock data for history and profile screens.
+- Camera/photo upload and biometric login are placeholders and not fully implemented.
+
+## Author
+
+Created as a learning project for Mobile Computing coursework.
