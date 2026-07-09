@@ -17,6 +17,14 @@ PanelKita is a Flutter mobile application prototype for an Indonesian market res
 - `lib/theme/app_colors.dart` — App color definitions
 - `lib/widgets/custom_text_field.dart` — Reusable text field widget
 
+## Screenshots
+
+![PanelKita login screen](assets/screenshots/login_screen.png)
+
+![PanelKita home screen](assets/screenshots/home_screen.png)
+
+![PanelKita app overview](assets/screenshots/app_overview.png)
+
 ## Features
 
 - Login screen with forgot password navigation
@@ -26,6 +34,10 @@ PanelKita is a Flutter mobile application prototype for an Indonesian market res
 - Editable product detail entry
 - Success confirmation dialog after submission
 - Mock history and profile views
+- MVC-style architecture with Provider state management
+- API integration using public JSONPlaceholder posts data
+- Local storage using SharedPreferences for login status and auth token
+- Local notification demo from Profile screen
 
 ## Requirements
 

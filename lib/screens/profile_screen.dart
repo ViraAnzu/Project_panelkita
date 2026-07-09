@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../theme/app_colors.dart';
+import '../services/notification_service.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -186,7 +187,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       {
                         'icon': Icons.notifications_outlined,
                         'label': 'Notifikasi',
-                        'onTap': () => _showNotImplemented(),
+                        'onTap': _showNotImplemented,
+                      },
+                      {
+                        'icon': Icons.send,
+                        'label': 'Kirim Notifikasi',
+                        'onTap': _sendTestNotification,
                       },
                     ],
                   ),
@@ -370,6 +376,20 @@ class _ProfileScreenState extends State<ProfileScreen> {
             );
           }),
         ],
+      ),
+    );
+  }
+
+  Future<void> _sendTestNotification() async {
+    await NotificationService().showNotification(
+      id: 1,
+      title: 'PanelKita Notification',
+      body: 'Ini adalah notifikasi demo dari aplikasi PanelKita.',
+    );
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('Notifikasi dikirim. Cek perangkat Anda.'),
+        duration: Duration(seconds: 2),
       ),
     );
   }
