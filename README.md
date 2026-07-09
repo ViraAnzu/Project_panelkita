@@ -4,16 +4,21 @@ PanelKita is a Flutter mobile application prototype for an Indonesian market res
 
 ## Project Structure
 
-- `lib/main.dart` — App entry point
-- `lib/screens/` — All app screens and navigation flows
-  - `login_screen.dart` — Login and forgot password navigation
+- `lib/main.dart` — App entry point and Provider setup
+- `lib/screens/` — UI screens and navigation flows
+  - `login_screen.dart` — Login screen with SharedPreferences login state
   - `home_screen.dart` — Main dashboard with bottom navigation
   - `input_step1_screen.dart` — Step 1: store and purchase date input
   - `input_step2_screen.dart` — Step 2: receipt photo and total amount input
   - `input_step3_screen.dart` — Step 3: product details and final submission
+  - `posts_screen.dart` — List of posts fetched from API using Provider
   - `forgot_password_screen.dart` — Password recovery screen
   - `history_screen.dart` — Shopping history screen
-  - `profile_screen.dart` — User profile screen
+  - `profile_screen.dart` — User profile screen with notification demo
+- `lib/controllers/` — Controller layer for app logic
+- `lib/models/` — Data models such as `Post`
+- `lib/providers/` — Provider state management classes
+- `lib/services/` — API and notification services
 - `lib/theme/app_colors.dart` — App color definitions
 - `lib/widgets/custom_text_field.dart` — Reusable text field widget
 
@@ -22,6 +27,10 @@ PanelKita is a Flutter mobile application prototype for an Indonesian market res
 ![PanelKita login screen](assets/screenshots/login_screen.png)
 
 ![PanelKita home screen](assets/screenshots/home_screen.png)
+
+![PanelKita posts screen](assets/screenshots/posts_screen.png)
+
+![PanelKita profile screen](assets/screenshots/profile_screen.png)
 
 ![PanelKita app overview](assets/screenshots/app_overview.png)
 
